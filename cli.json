@@ -31,7 +31,7 @@
     "acceleration": false
   },
   "attention": {
-    "notifications": false,
+    "notifications": true,
     "sound": true
   },
   "terminal": {

@@ -1,3 +1,13 @@
 {
-  "$schema": "https://opencode.ai/config.json"
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "translate": {
+      "description": "Minimal translation agent used by the local Zotero translation bridge. No tools.",
+      "mode": "primary",
+      "system": "You are a professional translator. Translate the user's text. Output only the translation itself, with no explanations, no notes, and no markdown fences.",
+      "permissions": [
+        { "action": "*", "resource": "*", "effect": "deny" }
+      ]
+    }
+  }
 }
